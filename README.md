@@ -338,3 +338,7 @@ Once you've completed the base project, try these enhancements:
 - Think about the problem step-by-step before coding
 
 Good luck, and have fun implementing 2048!
+
+## Credits and license
+
+The game is Gabriele Cirulli's [2048](https://github.com/gabrielecirulli/2048) (MIT), and the tile colors in `GUI.java` come from his stylesheet. Everything else here was written for this course, MIT licensed. See `LICENSE`.
